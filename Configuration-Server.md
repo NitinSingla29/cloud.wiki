@@ -1,1 +1,1 @@
-Welcome to the cloud wiki!
+It represent the central repository services for managing configuration for all other services in the cloud.
