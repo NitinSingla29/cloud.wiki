@@ -1,1 +1,7 @@
 It represent the central repository services for managing configuration for all other services in the cloud.
+
+
+
+
+**# Reference**
+* http://cloud.spring.io/spring-cloud-config/spring-cloud-config.html
