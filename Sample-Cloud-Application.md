@@ -1,0 +1,5 @@
+It represent a sample application based on spring cloud.
+
+Spring cloud based application several modules.
+
+1. **Configuration Server** It represent the central repository services for managing configuration for all other services in the cloud.
