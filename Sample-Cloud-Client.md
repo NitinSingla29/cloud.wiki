@@ -1,0 +1,1 @@
+It represent the sample application based on spring cloud which reads its configuration from central spring cloud configuration server.
